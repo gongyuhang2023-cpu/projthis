@@ -228,7 +228,7 @@ use_qmd <- function(name, path_proj = "analyses",
   usethis::use_template(
     "workflow.qmd",
     save_as = fs::path(path_proj, filename),
-    data = list(name = name, uuid = uuid, path_proj = path_proj),
+    data = list(name = name, uuid = uuid, path_proj = path_proj, date = format(Sys.Date(), "%Y-%m-%d")),
     ignore = ignore,
     open = open,
     package = "projthis"
