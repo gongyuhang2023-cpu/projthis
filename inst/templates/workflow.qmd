@@ -1,9 +1,7 @@
 ---
 title: "{{{name}}}"
-author:
-  - name: Jinlong Ru
-    orcid: 0000-0002-6757-6018
-date: 2026-01-26
+author: Gong Yuhang
+date: "{{{date}}}"
 toc: true
 toc-depth: 4
 number-sections: true
